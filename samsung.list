@@ -1,0 +1,49 @@
+# ==========================================
+# 三星国行系统更新 (FOTA) 与应用商店直连规则 (终极全量版)
+# 适用机型：三星 Galaxy S26 Ultra 等国行设备
+# ==========================================
+
+# --- 1. 系统固件更新 (FOTA / OTA) ---
+DOMAIN-SUFFIX,ospserver.net
+DOMAIN-SUFFIX,samsungdm.com
+DOMAIN-KEYWORD,fota-cloud-dn
+DOMAIN-KEYWORD,fota-s3-dn
+DOMAIN-KEYWORD,fota-ll-dn
+DOMAIN-KEYWORD,fota-secure-dn
+
+# --- 2. 三星应用商店与下载分发 (Galaxy Store & CDN) ---
+DOMAIN-SUFFIX,galaxyappstore.com
+DOMAIN-SUFFIX,samsungapps.com
+DOMAIN-SUFFIX,galaxyapps.com
+DOMAIN-SUFFIX,galaxystore.samsung.com
+DOMAIN-SUFFIX,samsungcloud.com
+DOMAIN-SUFFIX,samsungcloudsolution.com
+DOMAIN-SUFFIX,samsungcloudsolution.net
+DOMAIN-SUFFIX,samsungosp.com
+DOMAIN-KEYWORD,galaxyappstore
+DOMAIN-KEYWORD,samsungapps
+DOMAIN-KEYWORD,ospserver
+
+# --- 3. 国行 AI、Bixby 与系统视觉/多端协同 (新增补全) ---
+DOMAIN-SUFFIX,sbixby.com
+DOMAIN-SUFFIX,aibixby.com
+DOMAIN-SUFFIX,samsungvisioncloud.com
+DOMAIN-SUFFIX,samsung-dict.com
+DOMAIN-SUFFIX,samsungmdec.com
+
+# --- 4. 三星中国官网、商城与生态服务 ---
+DOMAIN-SUFFIX,samsung.com.cn
+DOMAIN-SUFFIX,samsung.cn
+DOMAIN-SUFFIX,samsung-cn.com
+DOMAIN-SUFFIX,samsungeshop.com.cn
+DOMAIN-SUFFIX,samsunggalaxyfriends.com
+DOMAIN-SUFFIX,samsungqbe.com
+DOMAIN-SUFFIX,game-platform.net
+
+# --- 5. 系统底层安全、账号与推送服务 ---
+DOMAIN-SUFFIX,samsungknox.com
+DOMAIN-SUFFIX,knoxemm.com
+DOMAIN-SUFFIX,samsungpush.com
+DOMAIN-SUFFIX,pushmessage.samsung.com
+DOMAIN-SUFFIX,mcsvc.samsung.com
+DOMAIN-SUFFIX,gos-gsp.io
